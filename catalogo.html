@@ -1,24 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundão da Moda</title>
+    <style>
+        /* Aqui é onde a mágica do tamanho e da cor acontece */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff5f8; /* Um fundinho rosa bem clarinho e fofo */
+            color: #4a4a4a;
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Centraliza tudo no meio da tela */
+            padding: 50px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 50px; /* Tamanho da letra do título */
+            color: #ff6bad; /* Cor rosa vibrante */
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 24px; /* Tamanho da letra dos textos */
+            margin-bottom: 30px;
+        }
+
+        .lista-moda {
+            font-size: 20px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 20px; /* Deixa as bordas arredondadas (fofas!) */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Sombra suave */
+            list-style: none; /* Tira as bolinhas da lista */
+        }
+
+        li {
+            margin: 10px 0;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+    </style>
 </head>
 <body>
-    <pre>
- Mundão da Moda
- Seja bem vindo ao site
-    </pre>
-   <pre>
-Oque você esta a procura?
-   </pre>
-   <pre>
- Aqui temos:
-    Moda Mascolina;
-    Moda Femenina;
-    Moda Infantil.
-   </pre>
+
+    <h1>Mundão da Moda</h1>
+    <p>Seja bem-vindo ao site!</p>
+
+    <p>O que você está procurando?</p>
+
+    <ul class="lista-moda">
+        <strong>Aqui temos:</strong>
+        <li>👕 Moda Masculina</li>
+        <li>👗 Moda Feminina</li>
+        <li>👶 Moda Infantil</li>
+    </ul>
 
 </body>
 </html>
